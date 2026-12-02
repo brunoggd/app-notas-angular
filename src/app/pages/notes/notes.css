@@ -1,0 +1,23 @@
+#notes-page {
+    padding: 40px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+
+    .title {
+        margin-bottom: 50px;
+        text-align: center;
+    }
+
+    .note-list {
+        background-image: url('/assets/bg.jpg');
+        border: 10px solid orange;
+        width: 70%;
+        min-width: 450px;
+        padding: 30px;
+        display: flex;
+        flex-direction: column;
+        align-items: center;
+        gap: 20px;
+    }
+}

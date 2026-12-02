@@ -1,0 +1,5 @@
+<article class="note-card">
+    <input type="text" class="card-title" [value]="note()?.title" (input)="updateTitle(note()?.id, $event)">
+                                                                                            <!-- $event: Objeto del evento -->
+    <input type="checkbox" [checked]="note()?.marked" (input)="updateMarked(note()?.id)">
+</article>
